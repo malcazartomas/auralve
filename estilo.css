@@ -1,0 +1,10 @@
+:root { color-scheme: light; }
+body { margin: 0; background: #98a79b; color: #1a231e; font: 400 17px/1.55 "Helvetica Neue", Helvetica, -apple-system, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+main { max-width: 640px; margin: 0 auto; padding: 56px 24px 72px; }
+.marca { font: 500 12px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .28em; text-transform: uppercase; margin: 0 0 36px; }
+h1 { font-weight: 500; font-size: 34px; line-height: 1.15; margin: 0 0 8px; }
+h2 { font-weight: 500; font-size: 20px; margin: 36px 0 8px; }
+p, li { margin: 0 0 12px; } ul { padding-left: 20px; }
+.fecha { color: #33403a; font-size: 14px; margin-bottom: 28px; }
+a { color: #1a231e; }
+.caja { background: #c3cdc4; border-radius: 12px; padding: 18px 20px; margin-top: 28px; }
